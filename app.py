@@ -18,7 +18,7 @@ html = r"""
 <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
 <style>
   * { box-sizing: border-box; }
-  body { margin:0; padding:10px 12px 18px; font-family:Arial,sans-serif; color:#202124; }
+  body { margin:0; padding:2px 12px 18px; font-family:Arial,sans-serif; color:#202124; }
   h2 { font-size:25px; margin:8px 0 12px; font-weight:650; }
   h3 { font-size:18px; margin:0 0 16px; }
   .intro { color:#666; margin:0 0 22px; font-size:14px; }
