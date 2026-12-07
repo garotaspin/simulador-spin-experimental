@@ -219,7 +219,7 @@ html = r"""
     const outcome=Math.random()<p?"+1":"−1";
     const collapsed=axisVectors[axis].map(v=>v*(outcome==="+1"?1:-1));
     history.push({axis,outcome,probability:100*p});
-    locked=true;thetaInput.disabled=true;phiInput.disabled=true;
+    thetaInput.disabled=true;phiInput.disabled=true;;thetaInput.disabled=true;phiInput.disabled=true;
     animateTo(collapsed);updateReadouts();
   });
   $("restart").addEventListener("click",()=>{
