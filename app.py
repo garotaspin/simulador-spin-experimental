@@ -153,7 +153,7 @@ html = r"""
     {type:"scatter3d",x:[-1.12,1.12],y:[0,0],z:[0,0],mode:"lines+text",text:["","X"],textposition:"top center",line:{color:"#dc2626",width:5},hoverinfo:"skip",showlegend:false},
     {type:"scatter3d",x:[0,0],y:[-1.12,1.12],z:[0,0],mode:"lines+text",text:["","Y"],textposition:"top center",line:{color:"#16a34a",width:5},hoverinfo:"skip",showlegend:false},
     {type:"scatter3d",x:[0,0],y:[0,0],z:[-1.12,1.12],mode:"lines+text",text:["","Z"],textposition:"top center",line:{color:"#2563eb",width:5},hoverinfo:"skip",showlegend:false},
-    {type:"scatter3d",x:[0,r[0]],y:[0,r[1]],z:[0,r[2]],mode:"lines+markers",line:{color:"#f59e0b",width:8},marker:{size:[2,6],color:"#f59e0b"},name:"Estado",hoverinfo:"skip"},
+    {type:"scatter3d",x:[0,r[0]],y:[0,r[1]],z:[0,r[2]],mode:"lines+markers",line:{color:"#f59e0b",width:10},marker:{size:[2,6],color:"#f59e0b"},name:"Estado",hoverinfo:"skip"},
     {type:"scatter3d",x:[r[0]],y:[r[1]],z:[r[2]],mode:"text",text:["|ψ⟩"],textposition:"top center",textfont:{size:15,color:"#92400e"},showlegend:false,hoverinfo:"skip"}
   ];
   const layout={height:490,margin:{l:0,r:0,t:0,b:0},showlegend:false,
