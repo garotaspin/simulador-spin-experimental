@@ -247,7 +247,7 @@ button:disabled {opacity:.45; cursor:not-allowed}
     $('barPlus').style.width=(100*p)+'%';
     $('barMinus').style.width=(100*(1-p))+'%';
     $('measure').textContent='Medir no eixo '+axis;
-    $('measure').disabled=locked;
+    $('measure').disabled=false;
   }
   function updateCoefficients() {
     const theta=Math.acos(clamp(r[2],-1,1)), phi=Math.atan2(r[1],r[0]);
@@ -284,14 +284,13 @@ button:disabled {opacity:.45; cursor:not-allowed}
   document.querySelectorAll('input[name="axis"]').forEach(el=>el.addEventListener('change',probabilities));
 
   $('measure').addEventListener('click',()=>{
-    if(locked)return;
     const axis=selectedAxis(), p=clamp((1+dot(r,axisVectors[axis]))/2,0,1);
     const outcome=Math.random()<p?'+1':'−1';
     const collapsed=axisVectors[axis].map(v=>v*(outcome==='+1'?1:-1));
     history.push({axis,outcome,probability:p});
     locked=true;
     thetaInput.disabled=true; phiInput.disabled=true;
-    $('status').textContent='Estado colapsado após a medida. Reinicie para preparar outro estado.';
+    $('status').textContent='Estado colapsado. Você pode realizar novas medidas; reinicie para preparar outro estado.';
     animationToken++;
     r=collapsed;
     drawVector(r).then(updateReadouts);
